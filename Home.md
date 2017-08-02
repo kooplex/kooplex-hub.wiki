@@ -12,4 +12,9 @@ Welcome to the kooplex-hub wiki!
 
 You can install pakcages into
 - ~/.conda/envs
-It will be also looked in /vol/ ?
+- /vol/$volname/condaenvs
+
+you can do it e.g. 
+conda create -p /vol/testvolume/qwpy35 python=3.5 ipykernel^C
+
+then it will appear among the kernels as `Environment (conda_qwpy35)` and will have python3.5 kernel in it

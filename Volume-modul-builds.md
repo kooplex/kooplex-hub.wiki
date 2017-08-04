@@ -25,7 +25,7 @@ cd /tmp/ipywidgets/
 pip install -e .
 #jupyter nbextension enable --py widgetsnbextension --sys-prefix
 
-echo "export CONDA_ENV_DIR=$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
+echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 ```
 ### Build module for python3.6
 ```
@@ -54,7 +54,7 @@ cd /tmp/ipywidgets/
 pip install -e .
 #jupyter nbextension enable --py widgetsnbextension --sys-prefix
 
-echo "export CONDA_ENV_DIR=$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
+echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 ```
 ### Build module for R
 ```
@@ -67,6 +67,6 @@ source activate $FULLDIR
 
 conda create -p $DIR/condaenvs  -c r r-essentials
 
-echo "export CONDA_ENV_DIR=$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
+echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 
 ```

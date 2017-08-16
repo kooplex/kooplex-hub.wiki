@@ -1,7 +1,8 @@
-Welcome to the kooplex-hub wiki!
+#Welcome to the kooplex-hub wiki!
 
 ### "Don't do"-s
-???
+- Don't edit notebooks in $HOME/share folder. The created .ipynb_checkpoints folder will be locked for other users and might create conflict if they want to edit notebooks in the same folder. 
+Instead edit in your home folders or create a personal folder under $HOME/share
 
 ### Ipywidgets
 

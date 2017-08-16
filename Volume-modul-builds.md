@@ -79,18 +79,34 @@ mkdir -p $DIR/condaenvs
 conda create -p $FULLDIR --quiet --yes python=3.4 ipykernel
 source activate $FULLDIR
 
-$CONDA_DIR/bin/conda install --quiet --yes pandas numpy scipy matplotlib seaborn plotly  bokeh pymysql sqlite ujson
-$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge  igraph lifelines folium 
-$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge jupyter_dashboards; jupyter dashboards quick-setup --sys-prefix
-$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge jupyter_cms; jupyter cms quick-setup --sys-prefix
+# THIS ENABLES THE NOTEBOOK EXTENSION TO FIND THE CONDA ENV
+echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 
-$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge geopy
-$CONDA_DIR/bin/conda install --quiet --yes biopython jinja2 xvfbwrapper 
+# MAKING NON PYTHON PACKAGES ACCESSIBLE
+echo "export PATH=\$PATH:$DIR/usr/bin" >> $DIR/bashrc
+echo "export LD_LIBRARY_PATH=\$LD_LIBRARY_PATH:$DIR/usr/bin" >> $DIR/bashrc
+
+# CONDA PACKAGES
+for CP in pandas numpy scipy matplotlib seaborn plotly  bokeh pymysql sqlite ujson biopython jinja2 xvfbwrapper r rpy2 
+do
+    $CONDA_DIR/bin/conda install --quiet --yes $CP
+done
+
+# CONDA-FORGE PACKAGES
+for CP in igraph lifelines folium jupyter_dashboards jupyter_cms geopy
+do
+    $CONDA_DIR/bin/conda install --quiet --yes -c conda-forge $CP
+done
+
+# OTHER CONDA PACKAGES
 $CONDA_DIR/bin/conda install --quiet --yes -c bioconda ete3 bowtie dendropy 
 $CONDA_DIR/bin/conda install --quiet --yes -c etetoolkit ete3_external_apps
 
-$CONDA_DIR/bin/conda install --quiet --yes r rpy2 
+# ACTIVATING PACKAGES
+jupyter dashboards quick-setup --sys-prefix
+jupyter cms quick-setup --sys-prefix
 
+# NON CONDA PYTHON PACKAGES
 pip install sklearn-pandas
 
 cd /tmp
@@ -101,8 +117,8 @@ cd /tmp/ipywidgets/
 pip install -e .
 #jupyter nbextension enable --py widgetsnbextension --sys-prefix
 
-echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 
+# TEMPORARY DIR FOR DOWNLOADS
 TMP=/tmp/pkg
 mkdir -p $TMP
 cd $TMP
@@ -127,12 +143,12 @@ cd $TMP; wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-bl
 mkdir $DIR/install/blast
 tar -xf ncbi-blast-2.6.0+-x64-linux.tar.gz -C $DIR/install/blast
 
+# NEEDS ACCEPTING UELA (user end license agreement)
 # Get GenomeAnalysisTK.jar  picard.jar
 echo " Get GenomeAnalysisTK.jar  picard.jar"
 # cp *jar /vol/bio/usr/bin/
 echo " cp *jar /vol/bio/usr/bin/"
 
-echo "export PATH=\$PATH:$DIR/usr/bin" >> $DIR/bashrc
-echo "export LD_LIBRARY_PATH=\$LD_LIBRARY_PATH:$DIR/usr/bin" >> $DIR/bashrc
+# EXTRA PATH ADDITIONS
 export PATH=$PATH:$DIR/install/samtools/bin/:$DIR/install/blast/ncbi-blast-2.6.0+/bin/:$DIR/install/bwa/bwakit >>  $DIR/bashrc
 ```

@@ -70,3 +70,69 @@ conda create -p $DIR/condaenvs  -c r r-essentials
 echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 
 ```
+### Build module for Bio
+```
+DIR=/vol/bio/
+FULLDIR=$DIR/condaenvs/bio
+
+mkdir -p $DIR/condaenvs
+conda create -p $FULLDIR --quiet --yes python=3.4 ipykernel
+source activate $FULLDIR
+
+$CONDA_DIR/bin/conda install --quiet --yes pandas numpy scipy matplotlib seaborn plotly  bokeh pymysql sqlite ujson
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge  igraph lifelines folium 
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge jupyter_dashboards; jupyter dashboards quick-setup --sys-prefix
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge jupyter_cms; jupyter cms quick-setup --sys-prefix
+
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge geopy
+$CONDA_DIR/bin/conda install --quiet --yes biopython jinja2 xvfbwrapper 
+$CONDA_DIR/bin/conda install --quiet --yes -c bioconda ete3 bowtie dendropy 
+$CONDA_DIR/bin/conda install --quiet --yes -c etetoolkit ete3_external_apps
+
+$CONDA_DIR/bin/conda install --quiet --yes r rpy2 
+
+pip install sklearn-pandas
+
+cd /tmp
+if [ ! -d 'ipywidgets' ]; then
+  git clone https://github.com/jupyter-widgets/ipywidgets.git
+fi
+cd /tmp/ipywidgets/
+pip install -e .
+#jupyter nbextension enable --py widgetsnbextension --sys-prefix
+
+echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
+
+TMP=/tmp/pkg
+mkdir -p $TMP
+cd $TMP
+
+for PP in openjdk-8-jdk clustalw clustalo mafft mrbayes mrbayes-doc mrbayes-mpi libtbb2 libncurses5-dev libncursesw5-dev zlib1g-dev
+do
+  apt-rdepends $PP |grep -v "^ "| awk '{TT=$1;if(system("bash -c '\'' dpkg -l |grep "$1" '\''")) system("bash -c '\'' apt download "TT" '\''")  }'
+done
+ls *deb | xargs -n 1 echo | awk '{TT=$1;system("bash -c '\'' dpkg -X "TT" $DIR '\''")}'
+rm *deb
+
+cd $TMP; git clone git://github.com/samtools/samtools.git
+git clone https://github.com/samtools/bcftools.git
+git clone https://github.com/samtools/htslib.git
+git clone https://github.com/lh3/bwa.git
+cd $TMP/samtools; git checkout tags/1.5; make; make install -e prefix=$DIR/install/samtools
+cd $TMP/bcftools; git checkout tags/1.5; make; make install -e prefix=$DIR/install/bcftools
+cd $TMP/htslib;   git checkout tags/1.5; make; make install -e prefix=$DIR/install/htslib
+cd $TMP/bwa;      git checkout tags/v0.7.16; make; cp $TMP/bwa $DIR/install/bwa
+
+cd $TMP; wget ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-blast-2.6.0+-x64-linux.tar.gz
+mkdir $DIR/install/blast
+tar -xf ncbi-blast-2.6.0+-x64-linux.tar.gz -C $DIR/install/blast
+
+# Get GenomeAnalysisTK.jar  picard.jar
+echo " Get GenomeAnalysisTK.jar  picard.jar"
+# cp *jar /vol/bio/usr/bin/
+echo " cp *jar /vol/bio/usr/bin/"
+
+echo "export PATH=\$PATH:$DIR/usr/bin" >> $DIR/bashrc
+echo "export LD_LIBRARY_PATH=\$LD_LIBRARY_PATH:$DIR/usr/bin" >> $DIR/bashrc
+export PATH=$PATH:$DIR/install/samtools/bin/:$DIR/install/blast/ncbi-blast-2.6.0+/bin/:$DIR/install/bwa/bwakit >>  $DIR/bashrc
+```

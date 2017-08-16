@@ -127,7 +127,7 @@ for PP in openjdk-8-jdk clustalw clustalo mafft mrbayes mrbayes-doc mrbayes-mpi 
 do
   apt-rdepends $PP |grep -v "^ "| awk '{TT=$1;if(system("bash -c '\'' dpkg -l |grep "$1" '\''")) system("bash -c '\'' apt download "TT" '\''")  }'
 done
-ls *deb | xargs -n 1 echo | awk '{TT=$1;system("bash -c '\'' dpkg -X "TT" $DIR '\''")}'
+ls *deb | xargs -n 1 echo | awk -v DD=$DIR '{TT=$1;system("bash -c '\'' dpkg -X "TT" "DD" '\''")}'
 rm *deb
 
 cd $TMP; git clone git://github.com/samtools/samtools.git

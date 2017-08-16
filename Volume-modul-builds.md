@@ -150,5 +150,6 @@ echo " Get GenomeAnalysisTK.jar  picard.jar"
 echo " cp *jar /vol/bio/usr/bin/"
 
 # EXTRA PATH ADDITIONS
-export PATH=$PATH:$DIR/install/samtools/bin/:$DIR/install/blast/ncbi-blast-2.6.0+/bin/:$DIR/install/bwa/bwakit >>  $DIR/bashrc
+echo "export PATH=\$PATH:$DIR/install/samtools/bin/:$DIR/install/blast/ncbi-blast-2.6.0+/bin/:$DIR/
+install/bwa/bwakit" >>  $DIR/bashrc
 ```

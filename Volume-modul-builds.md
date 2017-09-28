@@ -1,3 +1,8 @@
+For packages that need gcc sometimes you have to add 
+```
+CFLAGS="-m64" pip install ....
+```
+
 ### Build modul for python2.7
 ```
 DIR=/vol/python27/

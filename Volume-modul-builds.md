@@ -21,14 +21,8 @@ $CONDA_DIR/bin/conda install --quiet --yes -c conda-forge geopy
 $CONDA_DIR/bin/conda install --quiet --yes biopython jinja2 
 $CONDA_DIR/bin/conda install --quiet --yes -c bioconda ete3 
  
-
-cd /tmp
-if [ ! -d 'ipywidgets' ]; then
-  git clone https://github.com/jupyter-widgets/ipywidgets.git 
-fi
-cd /tmp/ipywidgets/
-pip install -e .
-#jupyter nbextension enable --py widgetsnbextension --sys-prefix
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge ipywidgets
+jupyter nbextension enable --py widgetsnbextension --sys-prefix
 
 echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 ```
@@ -49,15 +43,9 @@ $CONDA_DIR/bin/conda install --quiet --yes -c conda-forge jupyter_cms; jupyter c
 $CONDA_DIR/bin/conda install --quiet --yes -c conda-forge geopy
 $CONDA_DIR/bin/conda install --quiet --yes biopython jinja2 
 $CONDA_DIR/bin/conda install --quiet --yes -c bioconda ete3 
- 
 
-cd /tmp
-if [ ! -d 'ipywidgets' ]; then
-  git clone https://github.com/jupyter-widgets/ipywidgets.git
-fi
-cd /tmp/ipywidgets/
-pip install -e .
-#jupyter nbextension enable --py widgetsnbextension --sys-prefix
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge ipywidgets
+jupyter nbextension enable --py widgetsnbextension --sys-prefix
 
 echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc
 ```
@@ -114,14 +102,10 @@ jupyter cms quick-setup --sys-prefix
 # NON CONDA PYTHON PACKAGES
 pip install sklearn-pandas
 
-cd /tmp
-if [ ! -d 'ipywidgets' ]; then
-  git clone https://github.com/jupyter-widgets/ipywidgets.git
-fi
-cd /tmp/ipywidgets/
-pip install -e .
-#jupyter nbextension enable --py widgetsnbextension --sys-prefix
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge ipywidgets
+jupyter nbextension enable --py widgetsnbextension --sys-prefix
 
+pip install pybel
 
 # TEMPORARY DIR FOR DOWNLOADS
 TMP=/tmp/pkg

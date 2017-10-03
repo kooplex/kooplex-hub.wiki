@@ -44,7 +44,7 @@ $CONDA_DIR/bin/conda install --quiet --yes -c conda-forge geopy
 $CONDA_DIR/bin/conda install --quiet --yes biopython jinja2 
 $CONDA_DIR/bin/conda install --quiet --yes -c bioconda ete3 
 
-$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge ipywidgets
+$CONDA_DIR/bin/conda install --quiet --yes -c conda-forge ipywidgets bqplot
 jupyter nbextension enable --py widgetsnbextension --sys-prefix
 
 echo "export CONDA_ENV_DIR=\$CONDA_ENV_DIR:$DIR/condaenvs" > $DIR/bashrc

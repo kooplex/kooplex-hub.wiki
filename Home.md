@@ -1,25 +1,34 @@
-# Welcome to the kooplex-hub wiki!
+# User Documentation
+## Introduction
+It's purpose is to give easy access to large databases, facilitate collaboration between members and groups and explore effective workflows in research.
 
-### "Don't do"-s
-- Don't edit notebooks in $HOME/share folder. The created .ipynb_checkpoints folder will be locked for other users and might create conflict if they want to edit notebooks in the same folder. 
-Instead edit in your home folders or create a personal folder under $HOME/share
+## Terminology
 
-### Ipywidgets
+## General guidelines
+### Navigation bar
+Navigation bar contains the following menus:
+- Reports
+- Projects
+- Gitlab
+- Owncloud
+- Help
 
-- To display all features of ipywidgets you will need the display function. If you invoke 
-`%pylab inline` for example, then you will override this display function. So make sure that the ordering is right!
-```
-%pylab inline
-from IPython.display import display, HTML
-```
+Only _Reports_ and _Help_ menus are available for unauthenticated users. The other menus check if a user is logged in or not. In the latter case, it redirects to login page. See details below.
 
-### Conda environments
+### Login page
+This is where credentials can be provided to log in which involve username and password. Furthermore, guest user can register and a (forgotten) password can be reset.
 
-You can install pakcages into
-- ~/.conda/envs
-- /vol/$volname/condaenvs
+### Reports
+This page where a user can access digested scientific output. See details »
 
-you can do it e.g. 
-conda create -p /vol/testvolume/qwpy35 python=3.5 ipykernel^C
+### Projects
+This page where a user can manage jupyter notebook projects. See details »
 
-then it will appear among the kernels as `Environment (conda_qwpy35)` and will have python3.5 kernel in it
+### Gitlab
+This page where a user can browse project or file issues. See details »
+
+### Owncloud
+This page where a user can access cloud storage. See details »
+
+### Help
+This involves tutorial videos, this user documentation and contact information.

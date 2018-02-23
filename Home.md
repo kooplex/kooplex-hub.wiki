@@ -7,11 +7,7 @@ It's purpose is to give easy access to large databases, facilitate collaboration
 ## General guidelines
 ### Navigation bar
 Navigation bar contains the following menus:
-- Reports
-- Projects
-- Gitlab
-- Owncloud
-- Help
+[[https://raw.githubusercontent.com/wiki/kooplex/kooplex-hub/figs/kooplex_navbar.png|alt=kooplex_navbar]]
 
 Only _Reports_ and _Help_ menus are available for unauthenticated users. The other menus check if a user is logged in or not. In the latter case, it redirects to login page. See details below.
 

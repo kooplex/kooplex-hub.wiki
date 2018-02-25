@@ -6,13 +6,13 @@ It's purpose is to give easy access to large databases, facilitate collaboration
 - **Container**:
 - **Image**:
 - **Project**:
-⋅⋅* _Member_:
-⋅⋅* _Scope_:
-⋅⋅* _Template_:
-⋅⋅* _Volume_:
+..* _Member_:
+..* _Scope_:
+..* _Template_:
+..* _Volume_:
 - **Report**: 
-⋅⋅* _Interactive document (Dashboard)_:
-⋅⋅* _Static document (HTML)_:
+..* _Interactive document (Dashboard)_:
+..* _Static document (HTML)_:
 
 ## General guidelines
 ### Navigation bar

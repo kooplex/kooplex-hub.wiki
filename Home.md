@@ -30,10 +30,10 @@ Only _Reports_ and _Help_ menus are available for unauthenticated users. The oth
 This is where credentials can be provided to log in which involve username and password. Furthermore, guest user can register and a (forgotten) password can be reset.
 
 ### Reports
-This page where a user can access digested scientific output. See details »
+This page where a user can access digested scientific output. [See details »](https://github.com/kooplex/kooplex-hub/wiki/Reports)
 
 ### Projects
-This page where a user can manage jupyter notebook projects. See details »
+This page where a user can manage jupyter notebook projects. [See details »](https://github.com/kooplex/kooplex-hub/wiki/Projects)
 
 ### Gitlab
 This page where a user can browse project or file issues. See details »

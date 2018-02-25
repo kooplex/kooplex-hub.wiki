@@ -2,7 +2,17 @@
 ## Introduction
 It's purpose is to give easy access to large databases, facilitate collaboration between members and groups and explore effective workflows in research.
 
-## Terminology
+## Kooplex Glossary
+- **Container**:
+- **Image**:
+- **Project**:
+..- _Member_:
+..- _Scope_:
+..- _Template_:
+..- _Volume_:
+- **Report**: 
+..- _Interactive document (Dashboard)_:
+..- _Static document (HTML)_:
 
 ## General guidelines
 ### Navigation bar

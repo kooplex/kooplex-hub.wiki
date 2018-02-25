@@ -7,12 +7,17 @@ It's purpose is to give easy access to large databases, facilitate collaboration
 - **Image**:
 - **Project**:
   * _Member_:
+  * _Repository_:
   * _Scope_:
   * _Template_:
-  * _Volume_:
 - **Report**: 
   * _Interactive document (Dashboard)_:
   * _Static document (HTML)_:
+- **Spawner**:
+- **User**:
+- **Volume**:
+  * _Module volume_:
+  * _Storage volume_:
 
 ## General guidelines
 ### Navigation bar

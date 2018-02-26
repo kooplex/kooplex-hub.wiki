@@ -4,9 +4,16 @@ It's purpose is to give easy access to large databases, facilitate collaboration
 
 ## Kooplex Glossary
 ### Container
-In this application, the 'container' always refers to Docker container. Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted [volumes](#volume) which were (largely) fixed already at the container creation time and volume mounting at runtime is not possible.
+In this application, the 'container' always refers to [Docker container](https://www.docker.com/what-container). Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted [volumes](#volume) which were (largely) fixed already at the container creation time and [volume](#volume) mounting at runtime is not possible. The most relevant containers are [project](#project)-related ones from a [user](#user) point of view. These are created over a specified [image](#image) (a.k.a. template) and always run [Jupyter Notebooks](#notebook).
 
 ### Image
+In this application, the 'image' always refers to [Docker image](https://docs.docker.com/glossary/?term=image):
+> Docker images are the basis of [containers](#container). An Image is an ordered collection of root filesystem changes and the corresponding execution parameters for use within a container runtime. An image typically contains a union of layered filesystems stacked on top of each other. An image does not have state and it never changes.
+From a [user](#user) point of view, these images behave like starting templates for a [project](#project), which can be either an empty template or you can clone an already available [project](#project). When selecting an empty template choose by the image name. The basic image provides your project with all the necessary packages.
+In case you clone a project the following project groups are defined:
+  - _mine_: those projects you created so far.
+  - _shared_: those projects other users created but you are a collaborator of.
+  -  _public_: those projects that anyone can see.
 
 ### Notebook
 

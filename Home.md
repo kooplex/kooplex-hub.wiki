@@ -19,6 +19,7 @@ In case you clone a project the following project groups are defined:
 ### Notebook
 The _Jupyter notebook_ could refer to either a web-based application or a notebook document:
 > **A web application**: a browser-based tool for interactive authoring of documents which combine explanatory text, mathematics, computations and their rich media output.
+
 > **Notebook documents**: a representation of all content visible in the web application, including inputs and outputs of the computations, explanatory text, mathematics, images, and rich media representations of objects.
 
 (For more information, please visit the [web-site](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html))

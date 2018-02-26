@@ -32,14 +32,19 @@ Here we have made a distinction between them: the web app is alluded by _noteboo
 - **Scope**:
 
 ### Report
-- **Interactive document (Dashboard)**:
-- **Static document (HTML)**:
+Notebooks can be published in any of the following ways:
+- **Interactive document (Dashboard)**
+- **Static document (HTML)**
 
 ### User
 
 ### Volume
-- **Module volume**:
-- **Storage volume**:
+Here the _volume_ always refers to [Docker volume](https://docs.docker.com/glossary/?term=volume):
+> A volume is a specially-designated directory within one or more [containers](#container) that bypasses the Union File System. Volumes are designed to persist data, independent of the [container's](#container) life cycle. Docker therefore never automatically delete volumes when you remove a [container](#container), nor will it "garbage collect" volumes that are no longer referenced by a [container](#container).
+
+There are two types of volumes in this application:
+- **Module volume**: it contains installed conda environments, python and other packages. When you run a [notebook](#notebook) only one conda environment can enabled at once. However, other packages will be available.
+- **Storage volume**: it contains data from host.
 
 ## General guidelines
 ### Navigation bar

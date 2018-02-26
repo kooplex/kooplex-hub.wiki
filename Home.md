@@ -44,7 +44,7 @@ Here the _volume_ always refers to [Docker volume](https://docs.docker.com/gloss
 
 There are two types of volumes in this application:
 - **Module volume**: it contains installed conda environments, python and other packages. When you run a [notebook](#notebook) only one conda environment can enabled at once. However, other packages will be available.
-- **Storage volume**: it contains data from host.
+- **Storage volume**: it contains data from host filesystem.
 
 ## General guidelines
 ### Navigation bar

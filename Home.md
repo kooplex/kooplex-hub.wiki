@@ -1,6 +1,6 @@
 # User Documentation
 ## Introduction
-It's purpose is to give easy access to large databases, facilitate collaboration between members and groups and explore effective workflows in research.
+Kooplex is a collaborative data analytics platform which is built around the transparent shareable framework of the Jupyter ecosystem. It includes many components which are related to the topics of authentication and user database, project management, pipeline creation, data exploration, notebook versioning, shareable data analysis and collaborative forum.
 
 ## Kooplex Glossary
 ### Container

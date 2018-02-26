@@ -4,7 +4,7 @@ It's purpose is to give easy access to large databases, facilitate collaboration
 
 ## Kooplex Glossary
 ### Container
-In this application, the 'container' always refers to Docker container. Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted volumes which were (largely) fixed already at the container creation time and volume mounting at runtime is not possible.
+In this application, the 'container' always refers to Docker container. Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted [volumes](#Volume) which were (largely) fixed already at the container creation time and volume mounting at runtime is not possible.
 
 ### Image
 

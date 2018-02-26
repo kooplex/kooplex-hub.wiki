@@ -23,7 +23,8 @@ The _Jupyter notebook_ could refer to either a web-based application or a notebo
 > **Notebook documents**: a representation of all content visible in the web application, including inputs and outputs of the computations, explanatory text, mathematics, images, and rich media representations of objects.
 
 (For more information, please visit the [web-site](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html))
-Here we have made a distinction between them: the web app is alluded by _notebook server_ and the document is called simply by _notebook_. The system starts [containers](#container) for each user and [project](#project).
+
+Here we have made a distinction between them: the web app is alluded by _notebook server_ and the document is called simply by _notebook_. The system starts [containers](#container) for each [user](#user) and [project](#project).
 
 ### Project
 - **Member**:
@@ -33,8 +34,6 @@ Here we have made a distinction between them: the web app is alluded by _noteboo
 ### Report
 - **Interactive document (Dashboard)**:
 - **Static document (HTML)**:
-
-### Spawner
 
 ### User
 

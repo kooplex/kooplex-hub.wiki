@@ -4,7 +4,7 @@ It's purpose is to give easy access to large databases, facilitate collaboration
 
 ## Kooplex Glossary
 ### Container
-In this application, the _container_ always refers to [Docker container](https://www.docker.com/what-container). Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted [volumes](#volume) which were (largely) fixed already at the container creation time and [volume](#volume) mounting at runtime is not possible. The most relevant containers are [project](#project)-related ones from a [user](#user) point of view. These are created over a specified [image](#image) (a.k.a. template) and always run [Jupyter Notebooks](#notebook).
+In this application, the _container_ always refers to [Docker container](https://www.docker.com/what-container). Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted [volumes](#volume) which were (largely) fixed already at the container creation time and [volume](#volume) mounting at runtime is not possible. The most relevant containers are [project](#project)-related ones from a [user](#user) point of view. These are created over a specified [image](#image) (a.k.a. template) and always run a [notebook server](#notebook).
 
 ### Image
 In this application, the _image_ always refers to [Docker image](https://docs.docker.com/glossary/?term=image):
@@ -17,6 +17,12 @@ In case you clone a project the following project groups are defined:
   - **public**: those projects that anyone can see.
 
 ### Notebook
+The _Jupyter notebook_ could refer to either a web-based application or a notebook document:
+> **A web application**: a browser-based tool for interactive authoring of documents which combine explanatory text, mathematics, computations and their rich media output.
+> **Notebook documents**: a representation of all content visible in the web application, including inputs and outputs of the computations, explanatory text, mathematics, images, and rich media representations of objects.
+
+(For more information, please visit the [web-site](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html))
+Here we have made a distinction between them: the web app is alluded by _notebook server_ and the document is called simply by _notebook_. The system starts [containers](#container) for each user and [project](#project).
 
 ### Project
 - **Member**:

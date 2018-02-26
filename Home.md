@@ -9,6 +9,7 @@ In this application, the 'container' always refers to [Docker container](https:/
 ### Image
 In this application, the 'image' always refers to [Docker image](https://docs.docker.com/glossary/?term=image):
 > Docker images are the basis of [containers](#container). An Image is an ordered collection of root filesystem changes and the corresponding execution parameters for use within a container runtime. An image typically contains a union of layered filesystems stacked on top of each other. An image does not have state and it never changes.
+
 From a [user](#user) point of view, these images behave like starting templates for a [project](#project), which can be either an empty template or you can clone an already available [project](#project). When selecting an empty template choose by the image name. The basic image provides your project with all the necessary packages.
 In case you clone a project the following project groups are defined:
   - _mine_: those projects you created so far.

@@ -19,7 +19,7 @@ The description of the above figure:
 * **a)** Button for starting or opening the [project](https://github.com/kooplex/kooplex-hub/wiki#project)
 * **b)** Description of the [project](https://github.com/kooplex/kooplex-hub/wiki#project)
 * **c)** [Container](https://github.com/kooplex/kooplex-hub/wiki#container) status icon
-* **d)** Project name
+* **d)** [Project](https://github.com/kooplex/kooplex-hub/wiki#project) name
 * **e)** Button for stopping the [container](https://github.com/kooplex/kooplex-hub/wiki#container)
 * **f)** Button for opening the [project](https://github.com/kooplex/kooplex-hub/wiki#project) (disable for an unstarted project)
 * **g)** Button for publishing the [project](https://github.com/kooplex/kooplex-hub/wiki#project) (disable for an unstarted project)

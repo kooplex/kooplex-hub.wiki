@@ -59,10 +59,10 @@ This page where a user can access digested scientific output. [See details »](h
 This page where a user can manage jupyter notebook projects. [See details »](https://github.com/kooplex/kooplex-hub/wiki/Projects)
 
 ### Gitlab
-This page where a user can browse project or file issues. See details »
+This page where a user can browse project or file issues. [See details »](https://docs.gitlab.com/ce/user/)
 
 ### Owncloud
-This page where a user can access cloud storage. See details »
+This page where a user can access cloud storage. [See details »](https://doc.owncloud.org/server/latest/user_manual/)
 
 ### Help
 This involves tutorial videos, this user documentation and contact information.

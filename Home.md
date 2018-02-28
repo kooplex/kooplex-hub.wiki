@@ -4,13 +4,13 @@ Kooplex is a collaborative data analytics platform which is built around the tra
 
 ## Kooplex Glossary
 ### Container
-In this application, the _container_ always refers to [Docker container](https://www.docker.com/what-container). Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted [volumes](#volume) which were (largely) fixed already at the container creation time and [volume](#volume) mounting at runtime is not possible. The most relevant containers are [project](#project)-related ones from a [user](#user) point of view. These are created over a specified [image](#image) (a.k.a. template) and always run a [notebook server](#notebook).
+In this application, the _container_ always refers to [Docker container](https://www.docker.com/what-container). Docker computer program implements OS-level, lightweight virtualization (a.k.a. containerization). Therefore several containers can be run within a single server simultaneously (due to sharing of operating system kernel) and can cooperate with each other. Each container can only use the allocated resources and the mounted [volumes](#volume) which were (largely) fixed already at the container creation time and [volume](#volume) mounting at runtime is not possible. The most relevant containers are [project](#project)-related ones from a user point of view. These are created over a specified [image](#image) (a.k.a. template) and always run a [notebook server](#notebook).
 
 ### Image
 In this application, the _image_ always refers to [Docker image](https://docs.docker.com/glossary/?term=image):
 > Docker images are the basis of [containers](#container). An Image is an ordered collection of root filesystem changes and the corresponding execution parameters for use within a container runtime. An image typically contains a union of layered filesystems stacked on top of each other. An image does not have state and it never changes.
 
-From a [user](#user) point of view, these images behave like starting templates for a [project](#project), which can be either an empty template or you can clone an already available [project](#project). When selecting an empty template choose by the image name. The basic image provides your project with all the necessary packages.
+From a user point of view, these images behave like starting templates for a [project](#project), which can be either an empty template or you can clone an already available [project](#project). When selecting an empty template choose by the image name. The basic image provides your project with all the necessary packages.
 In case you clone a project the following project groups are defined:
   - **mine**: those projects you created so far.
   - **shared**: those projects other users created but you are a collaborator of.
@@ -24,17 +24,15 @@ The _Jupyter notebook_ could refer to either a web-based application or a notebo
 
 (For more information, please visit the [web-site](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html))
 
-Here we have made a distinction between them: the web app is alluded by _notebook server_ and the document is called simply by _notebook_. The system starts [containers](#container) for each [user](#user) and [project](#project).
+Here we have made a distinction between them: the web app is alluded by _notebook server_ and the document is called simply by _notebook_. The system starts [containers](#container) for each user and [project](#project).
 
 ### Project
-The _project_ is a central item of Kooplex Hub. It links all of the igredients which are related to project work such as a repository of documents, [notebooks](#notebook), (smaller) data files, discussions etc. Project owner can choose and change the scope of it (private, internal, public, it is agreement with [GitLab project visibility](https://docs.gitlab.com/ce/public_access/public_access.html#visibility-of-projects)) and can add members (from the set of existing [users](#user)). There is a possibility to put certain project files under version control because their revision history can be stored in a web-based Git repository using GitLab ([see more information](https://docs.gitlab.com/ce/user/project/index.html)). GitLab also provides discussion forum where project-related issues (questions, suggested developments etc.) can be discussed by project members.
+The _project_ is a central item of Kooplex Hub. It links all of the igredients which are related to project work such as a repository of documents, [notebooks](#notebook), (smaller) data files, discussions etc. Project owner can choose and change the scope of it (private, internal, public, it is agreement with [GitLab project visibility](https://docs.gitlab.com/ce/public_access/public_access.html#visibility-of-projects)) and can add members (from the set of existing users). There is a possibility to put certain project files under version control because their revision history can be stored in a web-based Git repository using GitLab ([see more information](https://docs.gitlab.com/ce/user/project/index.html)). GitLab also provides discussion forum where project-related issues (questions, suggested developments etc.) can be discussed by project members.
 
 ### Report
 Notebooks can be published in any of the following ways:
 - **Interactive document (Dashboard)**
 - **Static document (HTML)**
-
-### User
 
 ### Volume
 Here the _volume_ always refers to [Docker volume](https://docs.docker.com/glossary/?term=volume):

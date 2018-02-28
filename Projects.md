@@ -30,3 +30,5 @@ The description of the above figure:
 ## Public projects
 
 ## New projects
+
+[[https://raw.githubusercontent.com/wiki/kooplex/kooplex-hub/figs/kooplex_new_project.png|alt=kooplex_new_project]]

@@ -31,8 +31,8 @@ The _project_ is a central item of Kooplex Hub. It links all of the igredients w
 
 ### Report
 Notebooks can be published in any of the following ways:
-- **Interactive document (Dashboard)**
-- **Static document (HTML)**
+- **Interactive document (Dashboard)**: there is an ability to run a notebook as standalone application and the author of notebook can arrange outputs (text, plots, widgets etc.) in grid- or report-like layouts ([see more information](http://jupyter-dashboards-layout.readthedocs.io/en/latest/#jupyter-dashboards-layout-extension)). In this way, other people can enter the inputs of computations which can have an impact on the outputs (e.g. plots) but source code cannot be changed.
+- **Static document (HTML)**: this option is a simpler way to export a notebook.
 
 ### Volume
 Here the _volume_ always refers to [Docker volume](https://docs.docker.com/glossary/?term=volume):

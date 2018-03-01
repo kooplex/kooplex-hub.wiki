@@ -3,9 +3,7 @@
 Sub navigation bar contains the following menus:
 
 [image]: figs/kooplex_project_subnavbar.png "Title"
-
 ![Alt text][image]
-![Alt text \label{mylabel}][image]
 
 ## My projects
 This page where a user can manage his or her own [projects](https://github.com/kooplex/kooplex-hub/wiki#project). The default view for the [project](https://github.com/kooplex/kooplex-hub/wiki#project) list is the compact view:
@@ -32,8 +30,6 @@ The description of the above figure:
 
 ## Public projects
 A reference to the [image](#image).
-
-See figure \ref{mylabel}.
 
 ## New projects
 

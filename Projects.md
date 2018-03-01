@@ -36,7 +36,7 @@ This page is where a user can create a new project.
 
 In the above [Figure:Projects:New project](#figureprojectsnew-project), there are the following tabs:
 * **Description**: the name of the new project should be entered and the description could be given.
-* **Template**: an [image](https://github.com/kooplex/kooplex-hub/wiki#image) should be chosen for the new project (default: _basic_)
+* **Template**: an [image](https://github.com/kooplex/kooplex-hub/wiki#image) should be chosen for the new project (default: _basic_ which provides the project with all the necessary packages)
 * **Module volumes**: [module volumes](https://github.com/kooplex/kooplex-hub/wiki#volume) could be attached to the new project (default: no volume is mounted)
 * **Storage volumes**: [storage volumes](https://github.com/kooplex/kooplex-hub/wiki#volume) could be attached to the new project (default: no storage is mounted)
 

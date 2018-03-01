@@ -45,24 +45,24 @@ There are two types of volumes in this application:
 ## General guidelines
 ### Navigation bar
 Navigation bar contains the following menus:
-[[https://raw.githubusercontent.com/wiki/kooplex/kooplex-hub/figs/kooplex_navbar.png|alt=kooplex_navbar]]
+![kooplex_navbar](figs/kooplex_navbar.png)
 
 Only _Reports_ and _Help_ menus are available for unauthenticated users. The other menus check if a user is logged in or not. In the latter case, it redirects to login page. See details below.
 
 ### Login page
-This is where credentials can be provided to log in which involve username and password. Furthermore, guest user can register and a (forgotten) password can be reset.
+This page is where credentials can be provided to log in which involve username and password. Furthermore, guest user can register and a (forgotten) password can be reset.
 
 ### Reports
-This page where a user can access digested scientific output. [See details »](https://github.com/kooplex/kooplex-hub/wiki/Reports)
+This page is where a user can access digested scientific output. [See details »](https://github.com/kooplex/kooplex-hub/wiki/Reports)
 
 ### Projects
-This page where a user can manage jupyter notebook projects. [See details »](https://github.com/kooplex/kooplex-hub/wiki/Projects)
+This page is where a user can manage jupyter notebook projects. [See details »](https://github.com/kooplex/kooplex-hub/wiki/Projects)
 
 ### Gitlab
-This page where a user can browse project or file issues. [See details »](https://docs.gitlab.com/ce/user/)
+This page is where a user can browse project or file issues. [See details »](https://docs.gitlab.com/ce/user/)
 
 ### Owncloud
-This page where a user can access cloud storage. [See details »](https://doc.owncloud.org/server/latest/user_manual/)
+This page is where a user can access cloud storage. [See details »](https://doc.owncloud.org/server/latest/user_manual/)
 
 ### Help
 This involves tutorial videos, this user documentation and contact information.

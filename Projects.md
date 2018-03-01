@@ -2,7 +2,7 @@
 # Sub navigation bar
 Sub navigation bar contains the following menus:
 
-### Image
+#### Image
 ![Caption](figs/kooplex_project_subnavbar.png)
 
 ## My projects

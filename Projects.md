@@ -4,7 +4,7 @@ Sub navigation bar contains the following menus:
 
 [[https://raw.githubusercontent.com/wiki/kooplex/kooplex-hub/figs/kooplex_project_subnavbar.png|alt=kooplex_project_subnavbar]]
 
-![Caption\label{mylabel}](figs/kooplex_project_subnavbar)
+![Caption\label{mylabel}](figs/kooplex_project_subnavbar.png)
 \text{See figure \ref{mylabel}.}
 
 

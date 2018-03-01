@@ -1,5 +1,4 @@
 # Projects
-# Sub navigation bar
 Sub navigation bar contains the following menus:
 
 ![kooplex_project_subnavbar](figs/kooplex_project_subnavbar.png)

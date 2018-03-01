@@ -9,7 +9,7 @@ This page where a user can manage his or her own [projects](https://github.com/k
 #### Figure:Projects:List
 ![kooplex_project_list](figs/kooplex_project_list.png)
 
-In the above [figure](#figureprojectslist), there are four types of items. The _test1_ and _test2_ [projects](https://github.com/kooplex/kooplex-hub/wiki#project) are distinguishable only because the [container](https://github.com/kooplex/kooplex-hub/wiki#container) of _test1_ is not present and the other one is present but stopped thus both [containers](https://github.com/kooplex/kooplex-hub/wiki#container) need to be (re)started. The notebook which belongs to _test3_ can be opened because its [container](https://github.com/kooplex/kooplex-hub/wiki#container) is present and running. The status icons of these [containers](https://github.com/kooplex/kooplex-hub/wiki#container) are shown on left side of the [project](https://github.com/kooplex/kooplex-hub/wiki#project) name. The [project](https://github.com/kooplex/kooplex-hub/wiki#project) owner of _test_ is not the authenticated [user](https://github.com/kooplex/kooplex-hub/wiki#user) which is shown on the right side of the [project](https://github.com/kooplex/kooplex-hub/wiki#project) name.
+In the above [figure](#figureprojectslist), there are four types of items. The _test1_ and _test2_ [projects](https://github.com/kooplex/kooplex-hub/wiki#project) are distinguishable only because the [container](https://github.com/kooplex/kooplex-hub/wiki#container) of _test1_ is not present and the other one is present but stopped thus both [containers](https://github.com/kooplex/kooplex-hub/wiki#container) need to be (re)started. The notebook which belongs to _test3_ can be opened because its [container](https://github.com/kooplex/kooplex-hub/wiki#container) is present and running. The status icons of these [containers](https://github.com/kooplex/kooplex-hub/wiki#container) are shown on left side of the [project](https://github.com/kooplex/kooplex-hub/wiki#project) name. The [project](https://github.com/kooplex/kooplex-hub/wiki#project) owner of _test_ is not the authenticated user which is shown on the right side of the [project](https://github.com/kooplex/kooplex-hub/wiki#project) name.
 
 An item of the [project](https://github.com/kooplex/kooplex-hub/wiki#project) list is a collapsible element: it should be clicked to show detailed content:
 #### Figure:Projects:Collapsed Item
@@ -28,7 +28,7 @@ The description of the above [figure](#figureprojectscollapsed-item):
 * **j)** The used [image](https://github.com/kooplex/kooplex-hub/wiki#image) name
 
 ## Public projects
-A reference to the [image](#image).
+This page where a user can use other users' public [projects](https://github.com/kooplex/kooplex-hub/wiki#project). In the [figure](#figureprojectscollapsed-item), there are some icons (**g)**, **h)** and **i)**) which are not shown in this case.
 
 ## New projects
 

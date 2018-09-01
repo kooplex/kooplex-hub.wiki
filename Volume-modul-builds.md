@@ -3,7 +3,36 @@ For packages that need gcc sometimes you have to add
 CFLAGS="-m64" pip install ....
 ```
 
-### Build modul for python2.7
+### Build module for molecular electronics
+```
+git clone https://github.com/openbabel/openbabel.git #tag 2.4.1
+mkdir openbabel-build
+cd openbabel-build
+cmake ../openbabel/ -DCMAKE_INSTALL_PREFIX=/vol/molecularelectronics/
+make -j4
+make install
+
+#### Set environmental variables
+export MOLELEC_DIR=/vol/molecularelectronics
+
+export PATH=$PATH:$MOLELEC_DIR/bin
+export PYTHONPATH=$PYTHONPATH:$MOLELEC_DIR/lib/python3.6/site-packages/
+export PATH=$PATH:$MOLELEC_DIR/=siesta/siesta-4.1-b3/Obj-parallel/
+export ASE_DIR=$MOLELEC_DIR/ase_ext
+export UTILS_DIR=$MOLELEC_DIR/Utils
+export DREI_DIR=$UTILS_DIR
+export YAEHMOPDIR=$MOLELEC_DIR/Yaehmop_build
+export PYYAEHMOPDIR=$MOLELEC_DIR/molecularelectronics/Yaehmopy
+export BABEL_EXE=$MOLELEC_DIR/bin/obabel
+export OMP_NUM_THREADS=8
+export DFTB_PREFIX=$MOLELEC_DIR/DFTB/DFTB_Parameters/mio-1-1/
+export DFTB_COMMAND=$MOLELEC_DIR/DFTB/dftbplus-18.2.x86_64-linux/bin/dftb+
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$MOLELEC_DIR/lib/:$MOLELEC_DIR/lib/x86_64-linux-gnu/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$MOLELEC_DIR/lib/openbabel/2.4.1
+export SIESTA_COMMAND="mpirun -n 8 $MOLELEC_DIR/siesta-4.1-b3/Obj-parallel/siesta < %s > %s"
+export SIESTA_PP_PATH=$MOLELEC_DIR/siesta-pseudos
+```
+### Build module for python2.7
 ```
 DIR=/vol/python27/
 FULLDIR=$DIR/condaenvs/python27
